@@ -1,1 +1,0 @@
-window.WIDGET_PAGES = [];
